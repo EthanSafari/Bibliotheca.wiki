@@ -44,4 +44,5 @@
 
 ## Deleting Notebooks
 - As a registered user, I will have the ability to delete any of the notebooks I have created
-  -Upon successful deleting of a notebook, I would like to have all the notes and information associated with it deleted as well
+  -Upon successful deleting of a notebook, I would like to have all the notes and information associated 
+   with it deleted as well
