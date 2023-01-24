@@ -1,5 +1,8 @@
 ## Wireframe of landing page for a non-authorized user
 ![bibliotheca-wireframe-landing](https://user-images.githubusercontent.com/94498213/214444396-8bca782d-7e3d-4f43-9e06-2c6e6a1768a8.png)
 
+## Wireframe to the log in form
+![bibliotheca-login](https://user-images.githubusercontent.com/94498213/214446675-b6e537bd-a92b-474c-9376-5bbb34fc0c31.png)
+
 ## Wireframe of interface/landing page for an authorized, logged in user:
 ![bibliotheca-wireframe](https://user-images.githubusercontent.com/94498213/214379543-a055dbda-cf89-4c73-addc-73ae2172e8fc.png)
