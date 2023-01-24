@@ -28,6 +28,9 @@
   - I can log out of my account and be redirected to the homepage
 
 
+***
+
+
 # Notebooks
 
 ## Create a Notebook
@@ -46,6 +49,9 @@
 - As a registered user, I will have the ability to delete any of the notebooks I have created, along with the notes inside of it
   - Upon successful deletion of a notebook, I would like to have all the notes and information associated 
     with it deleted as well
+
+
+***
 
 
 # Notes
