@@ -47,8 +47,9 @@
 
 ## Deleting Notebooks
 - As a registered user, I will have the ability to delete any of the notebooks I have created, along with the notes inside of it
-  - Upon successful deletion of a notebook, I would like to have all the notes and information associated 
+  - Upon successful deletion of a notebook, I would like to have all the information associated 
     with it deleted as well
+  - Upon deletion of a notebook, I want all the notes associated with that notebook to be deleted as well
 
 
 ***
@@ -60,6 +61,7 @@
 - As a registered user, I would Like to be able to view all my notes
   - I will be able to see all the notes associated with a certain notebook when clicking on a certain notebook
   - I will be able to view the details of a note when clicking on certain note
+
 ## Creating Notes
 - As a registered user, I would like to be able to create new notes in a certain notebook
   - I will be able to press on a button that will create a template for new notes within a certain notebook
