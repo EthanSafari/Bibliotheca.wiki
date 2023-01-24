@@ -17,3 +17,4 @@ _Bibliotheca_ is a clone of the organization web application of Evernote, theref
 
 
 _Useful Links_:
+- [Current Database Schema](https://github.com/EthanSafari/Bibliotheca/wiki/Current-Database-Schema)
