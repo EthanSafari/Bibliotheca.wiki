@@ -12,9 +12,9 @@ _Bibliotheca_ is a clone of the organization web application of Evernote, theref
 - Tags
 - Calendar
 - Tasks
-- Trashbin
+- Trash-bin
 - Search 
 
 
-_Useful Links_:
+### Useful Links:
 - [Current Database Schema](https://github.com/EthanSafari/Bibliotheca/wiki/Current-Database-Schema)
