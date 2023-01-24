@@ -1,12 +1,11 @@
-Welcome to the Bibliotheca wiki!
+## Welcome to the Bibliotheca Wiki!
 
+_Bibliotheca_ is a clone of the organization web application of Evernote, therefore its design is to keep the user organized in their day-to-day lives!
 
-Bibliotheca is a clone of the organization web application of Evernote, therefore its design is to keep the user organized in their day-to-day lives!
-
-Current features:
+### Current features:
 - None
 
-Upcoming features:
+### Upcoming features:
 - User
 - Notebooks
 - Notes
@@ -15,3 +14,5 @@ Upcoming features:
 - Tasks
 - Trashbin
 - Search 
+
+Useful Links:
