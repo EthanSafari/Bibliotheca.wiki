@@ -28,4 +28,20 @@
   - I can log out of my account and be redirected to the homepage
 
 
-#
+# Notebooks
+
+## Create a Notebook
+- As a registered user, I will have the ability to create a Notebook that will hold a number of notes within it
+  - I can give the Notebook a name in order to keep myself and my notes organized
+
+## Viewing Notebooks
+-  As a registered user, I will have the ability to access and view all my notebooks on the homepage
+  - I can click on a notebook in order to access all the notes within it
+
+## Editing Notebooks
+- As a registered user, I will have the ability to edit my notebook from within the notebook
+  - I can change the name of the notebook in order to keep myself more organized if I need to
+
+## Deleting Notebooks
+- As a registered user, I will have the ability to delete any of the notebooks I have created
+  -Upon successful deleting of a notebook, I would like to have all the notes and information associated with it deleted as well
