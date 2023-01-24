@@ -43,8 +43,8 @@
   - I can change the name of the notebook in order to keep myself more organized if I need to
 
 ## Deleting Notebooks
-- As a registered user, I will have the ability to delete any of the notebooks I have created
-  - Upon successful deleting of a notebook, I would like to have all the notes and information associated 
+- As a registered user, I will have the ability to delete any of the notebooks I have created, along with the notes inside of it
+  - Upon successful deletion of a notebook, I would like to have all the notes and information associated 
     with it deleted as well
 
 
