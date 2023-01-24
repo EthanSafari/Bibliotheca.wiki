@@ -15,4 +15,5 @@ _Bibliotheca_ is a clone of the organization web application of Evernote, theref
 - Trashbin
 - Search 
 
-Useful Links:
+
+_Useful Links_:
