@@ -8,4 +8,4 @@
 ![bibliotheca-login](https://user-images.githubusercontent.com/94498213/214446675-b6e537bd-a92b-474c-9376-5bbb34fc0c31.png)
 
 ## Wireframe of interface/landing page for an authorized, logged in user:
-![bibliotheca-wireframe](https://user-images.githubusercontent.com/94498213/214379543-a055dbda-cf89-4c73-addc-73ae2172e8fc.png)
+![bibliotheca-wireframe-final](https://user-images.githubusercontent.com/94498213/214448286-39b5f8f6-67ff-434c-b355-f2919d449ee5.png)
