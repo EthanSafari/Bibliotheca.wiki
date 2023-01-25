@@ -27,5 +27,5 @@
 
 ### Useful Links:
 - [Current Database Schema](https://github.com/EthanSafari/Bibliotheca/wiki/Current-Database-Schema)
-- [Current Wireframes for Application](https://github.com/EthanSafari/Bibliotheca/wiki/Wireframe)
+- [Current Wireframes for Application](https://github.com/EthanSafari/Bibliotheca/wiki/Wireframes)
 - [User Stories](https://github.com/EthanSafari/Bibliotheca/wiki/User-Stories)
