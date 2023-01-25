@@ -1,3 +1,10 @@
+## Colorscheme:
+** variations of shades of these colors will be used throughout the site **
+- background-color: black;
+- color: white;
+- border: grey;
+
+
 ## Wireframe of landing page for a non-authorized user
 ![bibliotheca-wireframe-landing](https://user-images.githubusercontent.com/94498213/214444396-8bca782d-7e3d-4f43-9e06-2c6e6a1768a8.png)
 
