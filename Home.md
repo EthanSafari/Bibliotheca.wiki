@@ -9,12 +9,11 @@
 ## Feature Lists:
 
 ### Current features:
-- None
-
-### Upcoming features:
 - User
 - Notebooks
 - Notes
+
+### Upcoming features:
 - Tags
 - Calendar
 - Tasks
